@@ -1,4 +1,7 @@
 # TSK-M09 · Validasi transaksi dan blok di MOD-04 · 🟢 selesai · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-04 (crates/consensus) · **Untuk:** FTR-01 sampai FTR-05
 - **Bergantung pada:** TSK-M03, M04, M05, M07, M08, M21, M24, TSK-S02, DEC-09, DEC-13, DEC-17 · **Memblokir:** TSK-F01, TSK-M13
 - **Estimasi:** M · **Ditulis:** Quick (kode dan test), 31 Oktober 2026

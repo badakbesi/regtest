@@ -1,4 +1,7 @@
 # TSK-M08 · Target compact, ASERT, chainwork, cap waktu, dan genesis regtest di MOD-04 · 🟢 selesai · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-04 (crates/consensus) · **Untuk:** FTR-01 sampai FTR-04
 - **Bergantung pada:** TSK-M05, TSK-M25, TSK-S02, DEC-15 · **Memblokir:** TSK-M09
 - **Estimasi:** M · **Ditulis:** Quick (kode dan test), 30 Oktober 2026

@@ -4,11 +4,7 @@
 
 use std::process::ExitCode;
 
-use zevrigo_miner::{
-    ATTEMPTS_PER_TEMPLATE, Command, Miner, MinerPow, RANDOMX_ATTEMPTS_PER_TEMPLATE, RandomxMode,
-    Round, USAGE, parse_args,
-};
-use zevrigo_primitives::Network;
+use zevrigo_miner::{ATTEMPTS_PER_TEMPLATE, Command, Miner, MinerPow, Round, USAGE, parse_args};
 
 const BIN_NAME: &str = "zevrigo-miner";
 
@@ -30,22 +26,10 @@ fn main() -> ExitCode {
             return ExitCode::from(2);
         }
     };
-    let (pow, attempts) = match (config.network, config.light) {
-        (Network::Regtest, _) => (MinerPow::Regtest, ATTEMPTS_PER_TEMPLATE),
-        (_, true) => (
-            MinerPow::Randomx(RandomxMode::Light),
-            RANDOMX_ATTEMPTS_PER_TEMPLATE,
-        ),
-        (_, false) => {
-            println!(
-                "RandomX mode cepat: dataset sekitar 2 GiB disusun saat kunci baru, sekitar 1 menit"
-            );
-            (
-                MinerPow::Randomx(RandomxMode::Fast),
-                RANDOMX_ATTEMPTS_PER_TEMPLATE,
-            )
-        }
-    };
+    // Repo ini hanya melayani regtest: `enum Network` cuma punya varian `Regtest`, dan parsing argumen
+    // (`apps/miner/src/cli/mod.rs`) sudah menolak `--light` lebih dulu (`ArgError::LightWithoutRandomx`).
+    // RandomX (MinerPow::Randomx) tidak pernah bisa dicapai di sini; lihat vendor/randomx-rs (tidak dipakai).
+    let (pow, attempts) = (MinerPow::Regtest, ATTEMPTS_PER_TEMPLATE);
     let result = Miner::connect_with_pow(
         &config.rpc_url,
         config.payout_kind,

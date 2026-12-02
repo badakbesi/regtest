@@ -1,4 +1,7 @@
 # TSK-M20 · Miner CPU dengan PoW dev regtest di MOD-13 · 🟢 selesai · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-13 (apps/miner) · **Untuk:** FTR-02
 - **Bergantung pada:** TSK-M05, TSK-M12, TSK-M18 · **Memblokir:** TSK-F02
 - **Estimasi:** S · **Ditulis:** Quick (kode dan test), 31 Oktober 2026

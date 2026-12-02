@@ -1,5 +1,12 @@
 # AGENTS.md: Zevrigo Coin (ZVRG)
 
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** folder ini adalah SALINAN kerja lokal untuk riset/kerja regtest
+> (lihat `AGENDA_DISKUSI.md` A16.1), bukan "repo inti" 5-repo yang dijelaskan di bawah. Repo inti asli tetap di
+> `zevrigo_lab/zevrigo` (netral, dipakai bersama semua repo lain). Remote git salinan ini adalah
+> `https://github.com/badakbesi/regtest.git` — BUKAN `github.com/badakbesi/zevrigo`. Bagian "Struktur repo dan peta
+> modul" serta rujukan DEC-08 di bawah menjelaskan struktur proyek ASLI (dipertahankan sebagai rujukan), bukan struktur
+> salinan ini.
+
 ## Tentang proyek
 Zevrigo Coin adalah blockchain Layer 1 Proof of Work yang ditulis dari nol dalam Rust.
 Lapisan dasarnya sengaja minimal: model UTXO, tanpa VM serbaguna, dan hanya tipe transaksi

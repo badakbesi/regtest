@@ -1,5 +1,8 @@
 # Spesifikasi Validasi Zevrigo Coin (ZVRG) v0.1: target, ASERT, chainwork, cap waktu, transaksi, coinbase, dan blok
 
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
+
 > Diperbarui: 30 Oktober 2026 · Pemilik: pencipta · Ditulis: Quick · Task: TSK-S02 · Status: 🟢 v0.1
 > Lokasi di repo: `docs/reference/spesifikasi-validasi-v0.1.md` · Melengkapi `spesifikasi-format-v0.1.md`
 

@@ -1,4 +1,7 @@
 # TSK-M27 · Blok cabang, pemilihan chain berdasarkan chainwork, dan reorg di MOD-11 · 🟢 selesai · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-11 (apps/node) · **Untuk:** FTR-04
 - **Bergantung pada:** TSK-M11, TSK-M18, TSK-S05 · **Memblokir:** TSK-M28, TSK-F04
 - **Estimasi:** M · **Ditulis:** Quick (kode dan test), 1 November 2026

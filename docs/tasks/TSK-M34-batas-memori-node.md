@@ -1,4 +1,7 @@
 # TSK-M34 · Batas memori node: blok cabang, indeks header, catatan blok tidak sah · 🟢 selesai · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-11 (apps/node) · **Untuk:** persiapan testnet (FTR-06)
 - **Bergantung pada:** TSK-M27, TSK-M28 · **Memblokir:** TSK-F06 · **Lanjutan:** TSK-M35 (disimpan di disk)
 - **Estimasi:** S · **Ditulis:** Quick (kode dan test), 2 November 2026

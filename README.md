@@ -10,7 +10,9 @@ Dokumentasi arsitektur, peta modul, keputusan desain, dan glosarium tersedia di 
 
 - Linux / WSL2 pada filesystem Linux asli (bukan `/mnt/c`)
 - Rust `1.99.0` melalui `rustup` (otomatis dikunci lewat `rust-toolchain.toml` beserta `rustfmt` dan `clippy`)
-- Perangkat sistem: `make`, `bash`, `git`, `cmake`, dan compiler C++ `g++` (wajib sejak PoW RandomX, DEC-01; di Ubuntu: `sudo apt-get install -y cmake g++`)
+- Perangkat sistem: `make`, `bash`, `git`, `cmake`, dan compiler C++ `g++` (dibutuhkan untuk membangun `vendor/randomx-rs`,
+  DEC-01; kode RandomX itu sendiri tidak dipakai jaringan regtest — lihat bagian berikut — tetapi crate `zevrigo-pow` tetap
+  bergantung padanya, jadi perangkat build C++ tetap wajib. Di Ubuntu: `sudo apt-get install -y cmake g++`)
 
 ## Verifikasi
 
@@ -44,8 +46,9 @@ untuk seed di belakang proxy TLS seperti Cloudflare Tunnel. `--connect` juga men
 
 Blok dan transaksi baru disiarkan antar node. Aturan lengkap di [docs/reference/spesifikasi-p2p-v0.1.md](docs/reference/spesifikasi-p2p-v0.1.md).
 
-Opsi `--testnet` (PoW RandomX, port bawaan RPC 18801 dan P2P 18800) sudah ada, tetapi testnet publik belum diluncurkan:
-cap waktu genesis testnet ditetapkan saat peluncuran (TSK-F06). Node, miner, CLI, dan wallet desktop sudah mendukung testnet.
+**Repo ini hanya melayani regtest.** `enum Network` di sini hanya punya varian `Regtest`; opsi `--testnet`/`--mainnet`
+tidak dikenal dan ditolak (`ArgError::Unknown`/`NetworkUnavailable`) di node, miner, dan CLI. Dependensi PoW RandomX
+(`vendor/randomx-rs`) tetap ada di repo (lihat Prasyarat) tetapi tidak pernah bisa dipanggil dari biner manapun di sini.
 
 ## Menambang di regtest
 
@@ -58,8 +61,8 @@ cargo run -p zevrigo-miner -- --payout <kunci x-only hex 64> --blocks 10
 Miner mengambil template dari node, mencari nonce dengan PoW dev regtest, dan mengirim blok. Hadiah coinbase bisa
 dibelanjakan setelah 100 blok. `--blocks 0` (bawaan) menambang terus sampai Ctrl-C.
 
-Untuk node `--testnet`, tambahkan `--testnet`: miner memakai RandomX mode cepat (butuh sekitar 2,5 GB RAM; dataset disusun
-sekitar satu menit setiap kunci berganti). `--light` memakai mode ringan (256 MB, jauh lebih lambat).
+Flag `--testnet` tidak dikenal miner di repo ini (`ArgError::Unknown`). Flag `--light` juga selalu ditolak di regtest
+(`ArgError::LightWithoutRandomx`): regtest tidak memakai RandomX, jadi mode ringan/cepat RandomX tidak relevan di sini.
 
 ## Wallet CLI regtest
 
@@ -79,8 +82,8 @@ miner, sehingga hadiah tambang masuk ke wallet. `balance` juga menampilkan trans
 (`keluar tertunda`, `masuk tertunda`, dan saldo setelah semuanya masuk blok), dan `send` tidak memilih koin yang sedang
 dibelanjakan. Aturan lengkap di [docs/reference/spesifikasi-wallet-v0.1.md](docs/reference/spesifikasi-wallet-v0.1.md).
 
-Untuk node `--testnet`, tambahkan `--testnet` ke setiap perintah: wallet disimpan terpisah di
-`~/.zevrigo/testnet/wallet.json`, alamatnya `tzvrg1...`, dan RPC bawaan `http://127.0.0.1:18801`.
+Flag `--testnet` tidak dikenal CLI wallet di repo ini (`ArgError::Unknown`): hanya alamat `rzvrg1...` (regtest) yang
+didukung.
 
 ## Aplikasi dan jaringan demo
 

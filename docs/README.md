@@ -1,5 +1,8 @@
 # Zevrigo Coin (ZVRG): dokumentasi
 
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
+
 > Diperbarui: 18 November 2026 · Pemilik: pencipta · Tahap: 🟢 FTR-01 sampai FTR-05 (regtest) · 🟢 FTR-07 wallet desktop ·
 > 🟡 FTR-11 jaringan demo publik regtest (VPS, DEC-38) · 🟡 pemisahan repo (DEC-39)
 

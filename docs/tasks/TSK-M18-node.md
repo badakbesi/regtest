@@ -1,4 +1,7 @@
 # TSK-M18 · Node regtest di MOD-11 · 🟢 selesai · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-11 (apps/node) · **Untuk:** FTR-01 sampai FTR-03
 - **Bergantung pada:** TSK-M09, M11, M12, M13, M26, DEC-10, DEC-19 · **Memblokir:** TSK-F01, TSK-M19, TSK-M20
 - **Estimasi:** M (dua langkah) · **Ditulis:** Quick (kode dan test), 31 Oktober 2026

@@ -1,4 +1,7 @@
 # TSK-M37 · Enkripsi file wallet dengan password · 🟢 selesai · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-09 (wallet-core), MOD-12 (cli) · **Untuk:** persiapan testnet (FTR-06), FTR-07
 - **Bergantung pada:** TSK-M19, DEC-27, DEC-10 bagian 8 · **Memblokir:** TSK-F06
 - **Estimasi:** M · **Ditulis:** Quick (kode dan test), 2 November 2026

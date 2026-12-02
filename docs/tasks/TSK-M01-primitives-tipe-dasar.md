@@ -1,4 +1,7 @@
 # TSK-M01 · Tipe dasar dan parameter chain di MOD-01 · 🟡 · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-01 (crates/primitives) · **Untuk:** FTR-01 sampai FTR-05
 - **Bergantung pada:** — · **Memblokir:** TSK-M02, TSK-M03, TSK-M04, TSK-M07, TSK-M08
 - **Estimasi:** M

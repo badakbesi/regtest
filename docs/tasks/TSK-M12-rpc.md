@@ -1,4 +1,7 @@
 # TSK-M12 · Tipe pesan, encoding nilai, dan server/klien JSON-RPC di MOD-08 · 🟢 selesai · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-08 (crates/rpc) · **Untuk:** FTR-01 sampai FTR-03
 - **Bergantung pada:** TSK-M03, TSK-S04, DEC-10 bagian 2 · **Memblokir:** TSK-M18, TSK-M19, TSK-M20, TSK-F01
 - **Estimasi:** M (dua langkah) · **Ditulis:** Quick (kode dan test), 31 Oktober 2026

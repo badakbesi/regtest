@@ -63,9 +63,7 @@ pub enum CliError {
         reason: String,
     },
     /// Node berjalan di jaringan lain dari jaringan CLI.
-    #[error(
-        "node berjalan di jaringan {actual}, bukan {expected} (pilih --regtest)"
-    )]
+    #[error("node berjalan di jaringan {actual}, bukan {expected} (pilih --regtest)")]
     WrongNetwork {
         /// Jaringan CLI.
         expected: String,

@@ -1,5 +1,10 @@
 # Sumber resmi Zevrigo (ZVRG)
 
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini menjelaskan sumber resmi proyek PUBLIK Zevrigo
+> (zevrigo.online, 5 repo di akun GitHub `badakbesi`). Folder ini adalah salinan kerja lokal untuk riset regtest saja
+> (lihat `AGENDA_DISKUSI.md` A16.1) — BUKAN salah satu dari kelima repo resmi di bawah, dan isinya tidak dipublikasikan.
+> Isi dokumen ini dipertahankan sebagai rujukan, bukan status salinan ini sendiri.
+
 > Ditetapkan pencipta 18 November 2026 (DEC-40). Dokumen ini adalah rujukan untuk mengenali Zevrigo yang asli: jaringan, repo,
 > rilis, domain, dan logo resmi. Hanya pencipta yang mengubahnya, lewat repo inti `badakbesi/zevrigo`. Domain resmi
 > `zevrigo.online` sejak 22 November 2026 (DEC-42).

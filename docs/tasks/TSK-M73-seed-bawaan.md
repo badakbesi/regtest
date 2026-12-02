@@ -1,4 +1,7 @@
 # TSK-M73 · Seed resmi bawaan · 🟢 · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-11 (`daemon`)
 - **Bergantung pada:** TSK-M28 (P2P di daemon), TSK-M45 (seed WebSocket), TSK-M67 (rekan operator tanpa blokir, DEC-41)
 - **Keputusan:** DEC-43 (pencipta 23 November 2026)

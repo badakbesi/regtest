@@ -1,4 +1,7 @@
 # TSK-M15 · Frasa BIP39, turunan BIP32, kunci akun publik, dan alamat bech32m di MOD-09 · 🟢 selesai · Prioritas: Tinggi
+
+> **Catatan salinan (`regtest/zevrigo`, 2 Des 2026):** dokumen ini berasal dari proyek ASLI (5-repo, `zevrigo_lab`) dan belum disesuaikan sepenuhnya. Repo/salinan ini **hanya melayani regtest** — `enum Network` di sini cuma punya varian `Regtest`; setiap sebutan testnet/mainnet di bawah adalah rujukan ke proyek asli, BUKAN fitur yang berfungsi di salinan ini.
+
 - **Jenis:** task modul · **Modul:** MOD-09 (crates/wallet-core), ditambah satu modul kecil di MOD-02 (crates/crypto) · **Untuk:** FTR-03
 - **Bergantung pada:** TSK-M04, TSK-S03, DEC-10 bagian 4, DEC-22 · **Memblokir:** TSK-M16, TSK-M19, TSK-M17
 - **Estimasi:** M · **Ditulis:** Quick (kode dan test), 1 November 2026
