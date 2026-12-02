@@ -250,7 +250,7 @@ fn official_seeds_only_when_asked_on_regtest() {
     let seed = REGTEST_SEEDS.first().copied().unwrap_or_default();
     assert_eq!(
         seed,
-        "/dns4/demo-seed-p2p.zevrigo.online/tcp/443/tls/sni/demo-seed-p2p.zevrigo.online/ws/p2p/12D3KooWPdd2VH92LVRwJNrokxKQJCerctJNksErJn5PB53kbEsD"
+        "/dns4/zevrigo-regtest-seed-p2p.zevrigo.online/tcp/443/tls/sni/zevrigo-regtest-seed-p2p.zevrigo.online/ws/p2p/12D3KooWRgfFRM2zh24By3G4FwtmSztWEJQSJc7gw7vAugsuVqti"
     );
     assert_eq!(official_seeds(Network::Regtest), REGTEST_SEEDS);
     for text in official_seeds(Network::Regtest) {

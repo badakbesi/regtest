@@ -77,8 +77,8 @@ pub const CHAIN_FILE: &str = "chain.redb";
 /// Seed resmi jaringan demo regtest (DEC-43, TSK-M73; `SUMBER_RESMI.md`): seed VPS lewat Cloudflare Tunnel, WebSocket dengan
 /// TLS. `PeerId` di akhir alamat diperiksa Noise, jadi node tidak tersambung ke seed tiruan di alamat yang sama.
 pub const REGTEST_SEEDS: &[&str] = &[concat!(
-    "/dns4/demo-seed-p2p.zevrigo.online/tcp/443/tls/sni/demo-seed-p2p.zevrigo.online/ws",
-    "/p2p/12D3KooWPdd2VH92LVRwJNrokxKQJCerctJNksErJn5PB53kbEsD"
+    "/dns4/zevrigo-regtest-seed-p2p.zevrigo.online/tcp/443/tls/sni/zevrigo-regtest-seed-p2p.zevrigo.online/ws",
+    "/p2p/12D3KooWRgfFRM2zh24By3G4FwtmSztWEJQSJc7gw7vAugsuVqti"
 )];
 
 /// Seed resmi bawaan jaringan `network` (DEC-43). Repo ini hanya melayani regtest.

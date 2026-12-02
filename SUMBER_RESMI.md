@@ -39,21 +39,21 @@ disebut dokumen sebelum tanggal itu merujuk riwayat tersebut.
 |---|---|---|
 | Mainnet | Belum diluncurkan | Ditetapkan saat peluncuran |
 | Testnet | Belum diluncurkan | Ditetapkan saat peluncuran (TSK-F06); nilai di kode sekarang sementara |
-| Regtest (jaringan demo publik) | Dimulai ulang 28 November 2026 (chain sebelumnya dihapus, seed baru); koin demo tidak bernilai | `8b9eb3187250bbdfe1577ebcb668c30003213a9ee6a4424427b08e38da364dab` |
+| Regtest (jaringan demo publik) | Dimulai ulang 2 Desember 2026 (chain sebelumnya dihapus 1 Des, seed baru); koin demo tidak bernilai | `8b9eb3187250bbdfe1577ebcb668c30003213a9ee6a4424427b08e38da364dab` |
 
 Genesis regtest sama di setiap komputer, jadi jaringan demo resmi dikenali dari seed resminya. Alamat ini juga tertanam di
 node (DEC-43): `zevrigo-node --regtest --datadir <folder> --seed-resmi` menyambung ke sana tanpa perlu disalin.
 
 ```
-/dns4/demo-seed-p2p.zevrigo.online/tcp/443/tls/sni/demo-seed-p2p.zevrigo.online/ws/p2p/12D3KooWPdd2VH92LVRwJNrokxKQJCerctJNksErJn5PB53kbEsD
+/dns4/zevrigo-regtest-seed-p2p.zevrigo.online/tcp/443/tls/sni/zevrigo-regtest-seed-p2p.zevrigo.online/ws/p2p/12D3KooWRgfFRM2zh24By3G4FwtmSztWEJQSJc7gw7vAugsuVqti
 ```
 
 | Layanan | Alamat |
 |---|---|
 | Situs utama (blog) | https://zevrigo.online |
-| Explorer demo | https://demo-explorer.zevrigo.online |
-| Gerbang RPC demo untuk wallet | https://demo-gerbang-rpc.zevrigo.online |
-| Faucet demo | https://demo-faucet.zevrigo.online |
+| Explorer demo | https://zevrigo-regtest-explorer.zevrigo.online |
+| Gerbang RPC demo untuk wallet | https://zevrigo-regtest-gerbang-rpc.zevrigo.online |
+| Faucet demo | https://zevrigo-regtest-faucet.zevrigo.online |
 
 Alamat Zevrigo hanya di domain `zevrigo.online` (dan repo serta rilis di akun GitHub `badakbesi`). Alamat di domain lain
 bukan bagian Zevrigo. Wallet 0.3.1 dan aplikasi Explorer 0.1.0 tidak tersambung lagi sejak 28 November 2026; pakai versi
