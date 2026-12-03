@@ -74,7 +74,9 @@ atau saat chain ditulis ulang. Jangan menerima koin demo sebagai pembayaran apa 
   `wallet-v<versi>`, dengan `SHA256SUMS.txt`. Bandingkan SHA-256 berkas yang diunduh dengan daftar itu dan dengan halaman unduh
   blog resmi.
 - **APK Android** ditandatangani sertifikat dengan sidik SHA-256:
-  `1575be5a086d9242ec0661108cba4fd71276d0e94a40bca33749f991e9e30c1a`.
+  `44dc10a5991293f34f6621f8948430b915cdf2d23241568f9fc61fb68fc94767`
+  (kunci rilis **diganti** 3 Desember 2026 — kunci lama hilang tanpa cadangan; sidik lama
+  `1575be5a086d9242ec0661108cba4fd71276d0e94a40bca33749f991e9e30c1a` TIDAK LAGI VALID sejak tanggal itu).
   APK dengan sertifikat lain bukan rilis resmi.
 - **Installer Windows** dan **AppImage Linux** belum bertanda tangan kode; Windows bisa menampilkan peringatan SmartScreen.
   Jalankan hanya bila SHA-256 cocok.
